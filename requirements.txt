@@ -2,6 +2,5 @@ matplotlib
 qiskit
 qiskit_ibm_runtime
 pylatexenc
-qiskit_aer
 python-dotenv
 numpy
