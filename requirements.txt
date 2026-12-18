@@ -4,3 +4,4 @@ qiskit_ibm_runtime
 pylatexenc
 python-dotenv
 numpy
+ipykernel
